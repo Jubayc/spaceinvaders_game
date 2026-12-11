@@ -1,0 +1,3 @@
+C:/Users/yaici/Documents/L3/P12/cpp/tps/tp3/exo5/spaceinvaders/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/spaceinvaders.dir
+C:/Users/yaici/Documents/L3/P12/cpp/tps/tp3/exo5/spaceinvaders/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/yaici/Documents/L3/P12/cpp/tps/tp3/exo5/spaceinvaders/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir

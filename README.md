@@ -2,7 +2,7 @@
 
 A simple 2D Space Invaders clone developed from scratch in C++ using SFML.
 
-![Gameplay screenshot](screenshot.png)
+![Gameplay screenshot](spaceinvader.png)
 
 ## How to Play
 
